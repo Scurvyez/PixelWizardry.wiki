@@ -7,11 +7,16 @@
 # New Shader Properties (shaderParameters in XML)
 ### _PulseSpeed
 * Controls the speed or pace at which the effects of the specified shader oscillate.
-* _PulseAmplitude
-* _OscillationSpeed
-* _HueLerp
-* _SaturationLerp
-* _ValueLerp
+### _PulseAmplitude
+* 
+### _OscillationSpeed
+* 
+### _HueLerp
+* 
+### _SaturationLerp
+* 
+### _ValueLerp
+* 
 
 ***
 

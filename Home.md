@@ -11,4 +11,7 @@
 
 ### Subtract
 > Looks at the color information in each channel and subtracts the blend color from the base color. In 8- and 16-bit images, any resulting negative values are clipped to zero.
-* Any graphic with this shaderType defined will be much darker than whatever color the texture originally was as the RGB values of each pixel in the background are subtracted by the RGB values of each pixel in the texture.
+* Any graphic with this shader defined will be much darker than whatever color the texture originally was as the RGB values of each pixel in the background are subtracted by the RGB values of each pixel in the texture.
+
+### Subtract Pulse
+* Same as above but with configurable pulse speed and intensity properties.

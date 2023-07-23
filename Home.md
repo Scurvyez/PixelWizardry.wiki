@@ -31,4 +31,5 @@
 * Same as above but with configurable pulse speed and intensity properties.
 
 ### Linear Burn
-> 
+> Looks at the color information in each channel and darkens the base color to reflect the blend color by decreasing the brightness. Blending with white produces no change.
+* Exactly as it says once again. The combined RGB values of each pixel in the texture are darkened by the RGB value of the pixel directly underneath. The effect of this shader is more intense than Multiply, producing darker shades overall.

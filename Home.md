@@ -2,9 +2,17 @@
 
 * Below is a list of all the finished shaders inside Pixel Wizardry, along with a thorough explanation and example for each. These can be used for any graphic in the game. Simply define them in your respective Defs' shaderType field in XML either via a PatchOperation or in your own custom def directly.
 
+### New Shader Properties (shaderParameters in XML)
+* _PulseSpeed
+* _PulseAmplitude
+* _OscillationSpeed
+* _HueLerp
+* _SaturationLerp
+* _ValueLerp
+
 ### Linear Dodge (Add)
 > Looks at the color information in each channel and brightens the base color to reflect the blend color by increasing the brightness. Blending with black produces no change.
-* So, any graphic (Texture2D for the sake of less explanation) this shader is applied to will, itself, act as a blending layer on top of any pixels underneath. The final color you see on the screen will be an added combination of the RGB values of the texture this shader is applied to and the RGB values of any pixel directly underneath the texture.
+* So, any graphic (Texture2D for the sake of less explanation) this shader is applied to will act as a blending layer on top of any pixels underneath. The final color you see on the screen will be an added combination of the RGB values of the texture this shader is applied to and the RGB values of any pixel directly underneath the texture.
 
 ### Linear Dodge (Add) Pulse
 * Same as above but with configurable pulse speed and intensity properties.

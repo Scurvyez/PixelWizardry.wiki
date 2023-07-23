@@ -11,6 +11,8 @@ Below are all the new shader properties added by Pixel Wizardry to allow more re
 ### _HueLerp
 * Controls the min and max bounding values to lerp between for the HSVToRGB shader's Hue.
 ### _SaturationLerp
-* Controls the min and max bounding values to lerp between for the HSVToRGB shader's Saturation. (0.0 = grayscale, 1.0 full color)
+* Controls the min and max bounding values to lerp between for the HSVToRGB shader's Saturation.
+* (0.0 = grayscale, 1.0 full color)
 ### _ValueLerp
-* Controls the min and max bounding values to lerp between for the HSVToRGB shader's Value. (0.0 = black, 1.0 = full color)
+* Controls the min and max bounding values to lerp between for the HSVToRGB shader's Value.
+* (0.0 = black, 1.0 = full color)

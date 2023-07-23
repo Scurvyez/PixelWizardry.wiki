@@ -33,3 +33,12 @@
 ### Linear Burn
 > Looks at the color information in each channel and darkens the base color to reflect the blend color by decreasing the brightness. Blending with white produces no change.
 * Exactly as it says once again. The combined RGB values of each pixel in the texture are darkened by the RGB value of the pixel directly underneath. The effect of this shader is more intense than Multiply, producing darker shades overall.
+
+### Transparent RGB To Black
+* This turns the final color displayed for each pixel in our texture to pure black while still retaining full transparency values (alpha channel).
+
+### Transparent Pulse
+* Color-wise, this shader functions exactly like RimWorld's vanilla Transparent shader but adds functionality to make the texture pulse in and out to produce a fade-in/out effect.
+
+### Transparent RGB To Grayscale
+*Similar to the Transparent RGB To Black shader above, this shader will desaturate every pixel in the texture leaving only the grayscale color values behind for each pixel while retaining all transparency.

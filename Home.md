@@ -4,22 +4,6 @@
 
 ***
 
-# New Shader Properties (shaderParameters in XML)
-### _PulseSpeed
-* Controls the speed or pace at which the effects of the specified shader oscillate. (Pulse shaders)
-### _PulseAmplitude
-* Controls the intensity at which the effects of the specified shader oscillate. (Pulse shaders)
-### _OscillationSpeed
-* Controls the speed or pace at which the effects of the specified shader oscillate. (Non-pulse shaders)
-### _HueLerp
-* Controls the min and max bounding values to lerp between for the HSVToRGB shader's Hue.
-### _SaturationLerp
-* Controls the min and max bounding values to lerp between for the HSVToRGB shader's Saturation. (0.0 = grayscale, 1.0 full color)
-### _ValueLerp
-* Controls the min and max bounding values to lerp between for the HSVToRGB shader's Value. (0.0 = black, 1.0 = full color)
-
-***
-
 ### Linear Dodge (Add)
 > Looks at the color information in each channel and brightens the base color to reflect the blend color by increasing the brightness. Blending with black produces no change.
 * So, any graphic (Texture2D for the sake of less explanation) this shader is applied to will act as a blending layer on top of any pixels underneath. The final color you see on the screen will be an added combination of the RGB values of the texture this shader is applied to and the RGB values of any pixel directly underneath the texture.

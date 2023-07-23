@@ -1,6 +1,6 @@
 # Pixel Wizardry
 
-## Below is a list of all the finished shaders inside Pixel Wizardry, along with a thorough explanation and example for each. These can be used for any graphic in the game. Simply define them in your respective Defs' shaderType field in XML either via a PatchOperation or in your own custom def.
+## Below is a list of all the finished shaders inside Pixel Wizardry, along with a thorough explanation and example for each. These can be used for any graphic in the game. Simply define them in your respective Defs' shaderType field in XML either via a PatchOperation or in your own custom def directly.
 
 ### Linear Dodge (Add)
 > Looks at the color information in each channel and brightens the base color to reflect the blend color by increasing the brightness. Blending with black produces no change.

@@ -59,14 +59,15 @@
       > * Magenta falls between 301 and 360°, or 0.836 to 1.
    * > Saturation describes the amount of gray in a particular color, from 0 to 100 percent. Reducing this component toward zero introduces more gray and produces a faded effect. Sometimes, saturation appears as a range from 0 to 1, where 0 is gray, and 1 is a primary color.
    * > Value works in conjunction with saturation and describes the brightness or intensity of the color, from 0 to 100 percent, where 0 is completely black, and 100 (or 1 depending on the scale being used) is the brightest and reveals the most color.
+* When applied to the vanilla `Bear_Grizzly` def via a [[PatchOperationAdd|https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationAdd]], the below XML will give the bears' textures a 
 ```xml
 <graphicData>
     <shaderType>PWBlendRGBToHSV</shaderType>
-        <shaderParameters>
-            <_H>0.85</_H>
-            <_S>2.0</_S>
-            <_V>1.0</_V>
-        </shaderParameters>
+    <shaderParameters>
+        <_H>0.85</_H>
+        <_S>2.0</_S>
+        <_V>1.0</_V>
+    </shaderParameters>
 </graphicData>
 ```
 

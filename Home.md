@@ -9,9 +9,9 @@
          * Multiply
          * Screen
          * Subtract
-         * (non-traditional) RGB to HSV
-         * (non-traditional) Transparent RGB to Grayscale
-         * (non-traditional) Transparent RGB to Black
+         * RGB to HSV
+         * Transparent RGB to Grayscale
+         * Transparent RGB to Black
 
    * Color Blindness Mode
       * Adds an accessibility setting to the game for persons with [[color blindness|https://enchroma.com/pages/types-of-color-blindness]]. Selectable modes are as follows.

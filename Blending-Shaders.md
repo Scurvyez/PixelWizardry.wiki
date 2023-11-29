@@ -20,13 +20,15 @@
 
 ### RGB To HSV
 * This shader converts the texture's RGB channels to HSV (Hue, Saturation, Value) and then back to RGB as a final output for what you see on screen. This allows for much greater control of the texture's final color, the amount of gray in a particular color, and its overall brightness or color intensity.
-> Hue is the color portion of the model, expressed as a number from 0 to 360°:
-> * Red falls between 0 and 60°, or 0 - 0.167 on a scale of 0 - 1.
-> * Yellow falls between 61 and 120°, or 0.169 - 0.333.
-> * Green falls between 121 and 180°, or 0.336 - 0.5.
-> * Cyan falls between 181 and 240°, or 0.502 -  0.666.
-> * Blue falls between 241 and 300°, or 0.669 to 0.833.
-> * Magenta falls between 301 and 360°, or 0.836 to 1.
+   * > Hue is the color portion of the model, expressed as a number from 0 to 360°:
+      > * Red falls between 0 and 60°, or 0 - 0.167 on a scale of 0 - 1.
+      > * Yellow falls between 61 and 120°, or 0.169 - 0.333.
+      > * Green falls between 121 and 180°, or 0.336 - 0.5.
+      > * Cyan falls between 181 and 240°, or 0.502 -  0.666.
+      > * Blue falls between 241 and 300°, or 0.669 to 0.833.
+      > * Magenta falls between 301 and 360°, or 0.836 to 1.
+   * > Saturation describes the amount of gray in a particular color, from 0 to 100 percent. Reducing this component toward zero introduces more gray and produces a faded effect. Sometimes, saturation appears as a range from 0 to 1, where 0 is gray, and 1 is a primary color.
+   * > Value works in conjunction with saturation and describes the brightness or intensity of the color, from 0 to 100 percent, where 0 is completely black, and 100 (or 1 depending on the scale being used) is the brightest and reveals the most color.
 
 ### Transparent RGB To Grayscale
 * Similar to the Transparent RGB To Black shader above, this shader will desaturate every pixel in the texture leaving only the grayscale color values behind for each pixel while retaining all transparency.

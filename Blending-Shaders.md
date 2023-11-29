@@ -22,7 +22,7 @@
 * This shader converts the texture's RGB channels to HSV (Hue, Saturation, Value) allowing control over those specific values over time in-game.
 
 ### Transparent RGB To Grayscale
-*Similar to the Transparent RGB To Black shader above, this shader will desaturate every pixel in the texture leaving only the grayscale color values behind for each pixel while retaining all transparency.
+* Similar to the Transparent RGB To Black shader above, this shader will desaturate every pixel in the texture leaving only the grayscale color values behind for each pixel while retaining all transparency.
 
 ### Transparent RGB To Black
 * This turns the final color displayed for each pixel in our texture to pure black while still retaining full transparency values (alpha channel).

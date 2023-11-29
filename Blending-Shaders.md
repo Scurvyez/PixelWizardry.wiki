@@ -62,7 +62,11 @@
 ```xml
 <graphicData>
     <shaderType>PWBlendRGBToHSV</shaderType>
-    <!-- Extra data omitted for clarity. -->
+        <shaderParameters>
+            <_H>0.85</_H>
+            <_S>2.0</_S>
+            <_V>1.0</_V>
+        </shaderParameters>
 </graphicData>
 ```
 

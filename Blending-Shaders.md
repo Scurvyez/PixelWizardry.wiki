@@ -1,6 +1,6 @@
 ### Linear Dodge (Add)
 > Looks at the color information in each channel and brightens the base color to reflect the blend color by increasing the brightness. Blending with black produces no change.
-* So, any graphic (Texture2D for the sake of less explanation) this shader is applied to will act as a blending layer on top of any pixels underneath. The final color you see on the screen will be an added combination of the RGB values of the texture this shader is applied to and the RGB values of any pixel directly underneath the texture.
+* So, any texture this shader is applied to will act as a blending layer on top of any pixels underneath. The final color you see on the screen will be an added combination of the RGB values of the texture this shader is applied to and the RGB values of any pixel directly underneath the texture.
 
 ### Linear Burn
 > Looks at the color information in each channel and darkens the base color to reflect the blend color by decreasing the brightness. Blending with white produces no change.
@@ -12,14 +12,21 @@
 
 ### Screen
 > Looks at each channel’s color information and multiplies the inverse of the blend and base colors. The result color is always a lighter color. Screening with black leaves the color unchanged. Screening with white produces white. The effect is similar to projecting multiple photographic slides on top of each other.
-* Any graphic with this shader will function very similar to Linear Dodge, however, the whites won't be as intense or... blown out, but the colors will be slightly amplified in brightness.
+* Any texture with this shader will function very similar to Linear Dodge, however, the whites won't be as intense or... blown out, but the colors will be slightly amplified in brightness.
 
 ### Subtract
 > Looks at the color information in each channel and subtracts the blend color from the base color. In 8- and 16-bit images, any resulting negative values are clipped to zero.
-* Any graphic with this shader defined will be much darker than whatever color the texture originally was as the RGB values of each pixel in the background are subtracted by the RGB values of each pixel in the texture.
+* Any texture with this shader defined will be much darker than whatever color the texture originally was as the RGB values of each pixel in the background are subtracted by the RGB values of each pixel in the texture.
 
 ### RGB To HSV
-* This shader converts the texture's RGB channels to HSV (Hue, Saturation, Value) allowing control over those specific values over time in-game.
+* This shader converts the texture's RGB channels to HSV (Hue, Saturation, Value) and then back to RGB as a final output for what you see on screen. This allows for much greater control of the texture's final color, the amount of gray in a particular color, and its overall brightness or color intensity.
+> Hue is the color portion of the model, expressed as a number from 0 to 360°:
+> * Red falls between 0 and 60°, or 0 - 0.167 on a scale of 0 - 1.
+> * Yellow falls between 61 and 120°, or 0.169 - 0.333.
+> * Green falls between 121 and 180°, or 0.336 - 0.5.
+> * Cyan falls between 181 and 240°, or 0.502 -  0.666.
+> * Blue falls between 241 and 300°, or 0.669 to 0.833.
+> * Magenta falls between 301 and 360°, or 0.836 to 1.
 
 ### Transparent RGB To Grayscale
 * Similar to the Transparent RGB To Black shader above, this shader will desaturate every pixel in the texture leaving only the grayscale color values behind for each pixel while retaining all transparency.

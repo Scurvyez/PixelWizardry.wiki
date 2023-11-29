@@ -9,22 +9,13 @@
 > Looks at the color information in each channel and subtracts the blend color from the base color. In 8- and 16-bit images, any resulting negative values are clipped to zero.
 * Any graphic with this shader defined will be much darker than whatever color the texture originally was as the RGB values of each pixel in the background are subtracted by the RGB values of each pixel in the texture.
 
-### Subtract Pulse
-* Same as above but with configurable pulse speed and intensity properties.
-
 ### Screen
 > Looks at each channel’s color information and multiplies the inverse of the blend and base colors. The result color is always a lighter color. Screening with black leaves the color unchanged. Screening with white produces white. The effect is similar to projecting multiple photographic slides on top of each other.
 * Any graphic with this shader will function very similar to Linear Dodge, however, the whites won't be as intense or... blown out, but the colors will be slightly amplified in brightness.
 
-### Screen Pulse
-* Same as above but with configurable pulse speed and intensity properties.
-
 ### Multiply
 > Looks at the color information in each channel and multiplies the base color by the blend color. The result color is always a darker color. Multiplying any color with black produces black. Multiplying any color with white leaves the color unchanged. When you’re painting with a color other than black or white, successive strokes with a painting tool produce progressively darker colors. The effect is similar to drawing on the image with multiple marking pens.
 * As Adobe's definition suggests, similar to Subtract, this shader will make the texture darker as it accounts for the pixels underneath it as well. Multiplying more and more RGB values will eventually get you to just black.
-
-### Multiply Pulse
-* Same as above but with configurable pulse speed and intensity properties.
 
 ### Linear Burn
 > Looks at the color information in each channel and darkens the base color to reflect the blend color by decreasing the brightness. Blending with white produces no change.
@@ -32,9 +23,6 @@
 
 ### Transparent RGB To Black
 * This turns the final color displayed for each pixel in our texture to pure black while still retaining full transparency values (alpha channel).
-
-### Transparent Pulse
-* Color-wise, this shader functions exactly like RimWorld's vanilla Transparent shader but adds functionality to make the texture pulse in and out to produce a fade-in/out effect.
 
 ### Transparent RGB To Grayscale
 *Similar to the Transparent RGB To Black shader above, this shader will desaturate every pixel in the texture leaving only the grayscale color values behind for each pixel while retaining all transparency.
